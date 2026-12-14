@@ -47,7 +47,7 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.Kiota.Http.HttpClientLibrary" Version="2.2.0" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.920" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.922" />
     </ItemGroup>
     <ItemGroup>
         <ProjectReference Include="..\..\..\soenneker.incident.httpclients\src\Soenneker.Incident.HttpClients\Soenneker.Incident.HttpClients.csproj" Condition="Exists('..\..\..\soenneker.incident.httpclients\src\Soenneker.Incident.HttpClients\Soenneker.Incident.HttpClients.csproj')" />
