@@ -17,7 +17,7 @@
         <AssemblyName>Soenneker.Incident.OpenApiClientUtil</AssemblyName>
         <PackageId>Soenneker.Incident.OpenApiClientUtil</PackageId>
         <PackageTags>incident openapiclientutil incidentio incidents oncall alerts openapi kiota client util singleton incidentopenapiclientutil csharp dotnet c# .net</PackageTags>
-        <Copyright>Copyright Â© 2026 Jake Soenneker</Copyright>
+        <Copyright>Copyright © 2026 Jake Soenneker</Copyright>
         <Authors>Jake Soenneker</Authors>
         <Company>https://soenneker.com</Company>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
